@@ -99,3 +99,4 @@ Custom exceptions are handled globally using `GlobalExceptionHandler`. The follo
     mvn spring-boot:run
 5. Access the API endpoints using a tool like Postman or curl.
    `http://localhost:9090`
+6. `Note: Refer DESIGN.md for detailed API specifications and response formats.`
